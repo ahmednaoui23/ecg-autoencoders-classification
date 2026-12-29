@@ -1,0 +1,7 @@
+classifieur,poids,accuracy,macro-F1,rappel N,rappel S,rappel V,rappel F
+LogReg,sans pondération,0.8668,0.2994,0.9643,0.0,0.1953,0.0
+LogReg,pondéré,0.7582,0.4365,0.7669,0.1882,0.8136,0.0488
+SVM,sans pondération,0.9321,0.4463,0.9828,0.0147,0.6882,0.0244
+SVM,pondéré,0.8725,0.4607,0.8999,0.1324,0.7981,0.0976
+RandomForest,sans pondération,0.9287,0.4136,0.9931,0.0,0.5663,0.0
+RandomForest,pondéré,0.8547,0.473,0.8712,0.1618,0.8674,0.0976

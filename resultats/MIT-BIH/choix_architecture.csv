@@ -1,0 +1,5 @@
+architecture,modèle,paramètres,MSE validation,macro-F1 validation
+dense,AE,190458,0.0163,0.3986
+dense,VAE,192522,0.05459,0.4605
+convolutive,AE,523793,0.0162,0.41282
+convolutive,VAE,525857,0.06556,0.3934

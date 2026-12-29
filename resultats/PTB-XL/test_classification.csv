@@ -1,0 +1,7 @@
+représentation,classifieur,accuracy,precision_macro,rappel_macro,f1_macro,auc_macro
+AE,LogReg,0.5304,0.4662,0.5219,0.4619,0.7888
+AE,SVM,0.6077,0.5026,0.5538,0.5112,0.8041
+AE,RandomForest,0.6757,0.5366,0.5338,0.5288,0.823
+VAE,LogReg,0.5555,0.4739,0.5431,0.4777,0.8021
+VAE,SVM,0.6083,0.4895,0.5449,0.5026,0.7978
+VAE,RandomForest,0.6814,0.5349,0.5335,0.5248,0.8317

@@ -1,0 +1,4 @@
+classifieur,écart dû aux hyperparamètres
+LogReg,0.0005
+RandomForest,0.0117
+SVM,0.0091

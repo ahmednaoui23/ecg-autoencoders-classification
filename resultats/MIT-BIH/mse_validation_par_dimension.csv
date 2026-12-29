@@ -1,0 +1,7 @@
+modèle,dimension,époques,MSE validation
+AE,8,33,0.05917
+AE,16,241,0.0163
+AE,32,300,0.00367
+VAE,8,57,0.06261
+VAE,16,42,0.05459
+VAE,32,46,0.05772
