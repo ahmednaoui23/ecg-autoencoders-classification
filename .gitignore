@@ -3,3 +3,7 @@ __pycache__/
 *.pt
 *.joblib
 *.tmp
+datasets/
+ecg_cache/
+.venv/
+.env
